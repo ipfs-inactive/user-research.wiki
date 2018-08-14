@@ -2,7 +2,7 @@ _Credit: https://github.com/ONRR/doi-extractives-data/wiki/User-Centered-Design-
 
 # Process Diagram
 This is a high level process to ensure we're designing with our users. See sections below for details about each step.
-![User Centered Design Process Diagram](#)
+![User Centered Design Process Diagram](https://user-images.githubusercontent.com/4827522/44073058-5ad300fe-9fd5-11e8-86ea-8a5c8be6f9d2.png)
 
 # Problem
 Clearly identify problems to ensure we're solving for real user needs.
